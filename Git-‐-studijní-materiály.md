@@ -24,4 +24,4 @@
 - `git config user.email "váš registrační email do GitHubu"`
 
 ### Nastavení vaší identifikace na domácích počítačích
-- `git 
+- `git config --global user.name "Jméno Příjmení"`
